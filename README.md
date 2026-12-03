@@ -1,16 +1,17 @@
-## Hi there 👋
+<div align="center">
+  <h1>nanowrg</h1>
+  <p>Android Native · Quantitative Systems · Linux Automation</p>
+  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,python,sqlite,linux,git,githubactions&theme=dark" alt="Tech Stack" />
+</div>
 
-<!--
-**nanowrg/nanowrg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+- **Mobile:** Desarrollo nativo en Kotlin y Jetpack Compose con persistencia *local-first*.
+- **Trading & Quant:** Motores de backtesting en Python, indicadores en Pine Script v6 y bots de alertas en tiempo real.
+- **Infraestructura:** Entornos Debian ligeros y pipelines CI/CD automatizados con GitHub Actions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+<div align="center">
+  <img src="./github-metrics.svg" alt="GitHub Metrics" />
+</div>
