@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+  <title id="title">nanowrg — perfil de desarrollador</title>
+  <desc id="desc">Banner futurista sobre desarrollo Android, sistemas de trading y automatización.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b16"/>
+      <stop offset="0.55" stop-color="#111a2b"/>
+      <stop offset="1" stop-color="#101026"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#39d5ff"/>
+      <stop offset="0.52" stop-color="#8b7bff"/>
+      <stop offset="1" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="42%" r="58%">
+      <stop offset="0" stop-color="#5145cd" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#5145cd" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#94a3b8" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="380" rx="28" fill="url(#background)"/>
+  <rect width="1200" height="380" rx="28" fill="url(#grid)"/>
+  <rect width="1200" height="380" rx="28" fill="url(#glow)"/>
+  <path d="M0 315C220 250 340 350 540 286S870 220 1200 275" fill="none" stroke="url(#accent)" stroke-opacity=".15" stroke-width="2"/>
+  <path d="M0 330C230 265 350 365 550 301S880 235 1200 290" fill="none" stroke="url(#accent)" stroke-opacity=".08" stroke-width="1"/>
+
+  <g transform="translate(82 92)">
+    <rect width="106" height="106" rx="30" fill="#0c1424" stroke="url(#accent)" stroke-width="2"/>
+    <path d="M27 72V53M45 72V34M63 72V46M81 72V24" stroke="#4bd8ff" stroke-width="8" stroke-linecap="round"/>
+    <path d="M24 39L44 52L63 37L84 21" fill="none" stroke="#c084fc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" filter="url(#softGlow)"/>
+    <circle cx="84" cy="21" r="5" fill="#e9d5ff"/>
+  </g>
+
+  <text x="225" y="145" fill="#f8fafc" font-family="Inter, Segoe UI, sans-serif" font-size="76" font-weight="800" letter-spacing="-3">nanowrg</text>
+  <rect x="230" y="166" width="390" height="3" rx="2" fill="url(#accent)"/>
+  <text x="230" y="215" fill="#cbd5e1" font-family="Inter, Segoe UI, sans-serif" font-size="23" font-weight="600">ANDROID NATIVE  ·  MARKET TOOLS  ·  AUTOMATION</text>
+  <text x="230" y="255" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="18">Construyendo software útil, interfaces cuidadas y herramientas de análisis.</text>
+
+  <g transform="translate(842 88)" fill="none" stroke="url(#accent)" stroke-width="2">
+    <path d="M0 83L70 43L132 60L199 13L258 35" stroke-opacity=".75"/>
+    <circle cx="0" cy="83" r="5" fill="#39d5ff"/>
+    <circle cx="70" cy="43" r="5" fill="#6cb5ff"/>
+    <circle cx="132" cy="60" r="5" fill="#8b7bff"/>
+    <circle cx="199" cy="13" r="5" fill="#aa7aff"/>
+    <circle cx="258" cy="35" r="5" fill="#c084fc"/>
+    <path d="M20 133H243M20 153H204M20 173H226" stroke-opacity=".22" stroke-width="1"/>
+    <rect x="21" y="218" width="42" height="42" rx="12" fill="#111a2b" stroke-opacity=".8"/>
+    <rect x="81" y="218" width="42" height="42" rx="12" fill="#111a2b" stroke-opacity=".8"/>
+    <rect x="141" y="218" width="42" height="42" rx="12" fill="#111a2b" stroke-opacity=".8"/>
+    <rect x="201" y="218" width="42" height="42" rx="12" fill="#111a2b" stroke-opacity=".8"/>
+    <path d="M34 247V235M42 247V229M50 247V239M94 230L109 245M109 230L94 245M154 247V230M149 235L154 230L159 235M214 232H230V246H214Z" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <text x="82" y="330" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13" letter-spacing="2">KOTLIN  /  PYTHON  /  LINUX  /  OPEN TO BUILD</text>
+</svg>
