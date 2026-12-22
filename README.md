@@ -33,11 +33,11 @@ Kotlin · Jetpack Compose · Python · Linux · GitHub Actions
 
 ## Proyectos
 
-### [TradeCanvas](https://github.com/nanowrg/TradeCanvas)
-Terminal móvil de análisis técnico para Android con gráficos interactivos, indicadores, herramientas de dibujo y alertas. Desarrollado con Kotlin y Jetpack Compose.
-
-### Otros proyectos
-También trabajo en aplicaciones Android para trading y reproducción multimedia. Sus repositorios no están enlazados aquí mientras permanezcan privados.
+- **[TradeCanvas](https://github.com/nanowrg/TradeCanvas)** — Terminal móvil de análisis técnico para Android (Kotlin / Jetpack Compose).
+- **[TradeCanvasLinux](https://github.com/nanowrg/TradeCanvasLinux)** — Versión de escritorio para Linux de TradeCanvas (Rust).
+- **[Fluid-Os](https://github.com/nanowrg/Fluid-Os)** — Proyecto de sistema/interfaz fluida en Kotlin.
+- **[Fast-trade-](https://github.com/nanowrg/Fast-trade-)** — App Android de ejecución rápida para Bitget y Bitunix (Kotlin).
+- **[Simplefx-Trade-](https://github.com/nanowrg/Simplefx-Trade-)** — App Android de ejecución rápida para SimpleFX (Kotlin).
 
 ## Tecnologías
 
