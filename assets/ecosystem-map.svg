@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 220" width="100%" height="220" role="img" aria-label="Mapa del ecosistema nanowrg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <style>
+      .title { font: 600 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f0f6fc; }
+      .sub { font: 400 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #8b949e; }
+      .tag { font: 500 10px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #c9d1d9; }
+      .label { font: 600 10px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #6e7681; letter-spacing: 0.08em; }
+    </style>
+  </defs>
+
+  <rect width="880" height="220" rx="14" fill="url(#bg)" stroke="#21262d" stroke-width="1"/>
+  <text x="28" y="30" class="label">ECOSISTEMA · KOTLIN / ANDROID / CI</text>
+
+  <!-- Card 1: TradeCanvas -->
+  <g transform="translate(28, 50)">
+    <rect width="194" height="142" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <circle cx="22" cy="24" r="5" fill="#38bdf8"/>
+    <text x="36" y="28" class="title">TradeCanvas</text>
+    <text x="16" y="54" class="sub">Terminal móvil de análisis</text>
+    <text x="16" y="70" class="sub">técnico y Pine Script v6.</text>
+    <rect x="16" y="96" width="66" height="20" rx="10" fill="#0c2d48"/>
+    <text x="27" y="110" class="tag" fill="#38bdf8">Charts</text>
+    <rect x="88" y="96" width="64" height="20" rx="10" fill="#1f2937"/>
+    <text x="102" y="110" class="tag">Alerts</text>
+    <line x1="16" y1="128" x2="178" y2="128" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.45"/>
+  </g>
+
+  <!-- Card 2: Simplefx-Trade- -->
+  <g transform="translate(238, 50)">
+    <rect width="194" height="142" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <circle cx="22" cy="24" r="5" fill="#a3e635"/>
+    <text x="36" y="28" class="title">Simplefx-Trade-</text>
+    <text x="16" y="54" class="sub">Ejecución rápida y ORB Evo</text>
+    <text x="16" y="70" class="sub">para cuentas SimpleFX.</text>
+    <rect x="16" y="96" width="66" height="20" rx="10" fill="#1f2d14"/>
+    <text x="29" y="110" class="tag">Forex</text>
+    <rect x="88" y="96" width="60" height="20" rx="10" fill="#1f2937"/>
+    <text x="102" y="110" class="tag">ORB</text>
+    <line x1="16" y1="128" x2="178" y2="128" stroke="#a3e635" stroke-width="1.5" stroke-opacity="0.45"/>
+  </g>
+
+  <!-- Card 3: Fast-trade- -->
+  <g transform="translate(448, 50)">
+    <rect width="194" height="142" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <circle cx="22" cy="24" r="5" fill="#f59e0b"/>
+    <text x="36" y="28" class="title">Fast-trade-</text>
+    <text x="16" y="54" class="sub">Cálculo de riesgo y órdenes</text>
+    <text x="16" y="70" class="sub">en Bitget y Bitunix.</text>
+    <rect x="16" y="96" width="70" height="20" rx="10" fill="#332309"/>
+    <text x="27" y="110" class="tag">Futures</text>
+    <rect x="92" y="96" width="58" height="20" rx="10" fill="#1f2937"/>
+    <text x="105" y="110" class="tag">Risk</text>
+    <line x1="16" y1="128" x2="178" y2="128" stroke="#f59e0b" stroke-width="1.5" stroke-opacity="0.45"/>
+  </g>
+
+  <!-- Card 4: Fluid-Os -->
+  <g transform="translate(658, 50)">
+    <rect width="194" height="142" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <circle cx="22" cy="24" r="5" fill="#a78bfa"/>
+    <text x="36" y="28" class="title">Fluid-Os</text>
+    <text x="16" y="54" class="sub">Ecosistema de ideas, Fit,</text>
+    <text x="16" y="70" class="sub">hábitos, DCA y Gemini AI.</text>
+    <rect x="16" y="96" width="60" height="20" rx="10" fill="#231942"/>
+    <text x="30" y="110" class="tag">AI OS</text>
+    <rect x="82" y="96" width="66" height="20" rx="10" fill="#1f2937"/>
+    <text x="95" y="110" class="tag">Habits</text>
+    <line x1="16" y1="128" x2="178" y2="128" stroke="#a78bfa" stroke-width="1.5" stroke-opacity="0.45"/>
+  </g>
+</svg>
